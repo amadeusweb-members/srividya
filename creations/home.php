@@ -27,7 +27,12 @@ function __link($content) {
 			<div class="container <?php echo $light ? '' : 'dark'; ?>">
 				<div class="row">
 					<div class="col-xl-7 col-lg-9 offset-1">
-						<img class="img-fluid" src="<?php __assetUrl('hero1.jpg');?>" /><br><br><br>
+						<a href="<?php echo __link('Services CTA2 Link'); ?>">
+							<img class="img-fluid" src="<?php __assetUrl('hero1.jpg');?>" />
+							<span class="bg-success button button-circle button-xlarge"><?php content('Services CTA2'); ?></span>
+						</a>
+
+						<br><br><br>
 
 						<div class="heading-block mb-4 border-bottom-0">
 							<div class="before-heading color-light"><?php content('Before Heading'); ?></div>
@@ -35,7 +40,7 @@ function __link($content) {
 						</div>
 						<p><?php content('Para Below Heading'); ?></p>
 
-						<a href="<?php echo __link('CTA Link'); ?>" data-scrollto="#price" class="button button-circle button-xlarge font-weight-normal ml-0" data-offset="85" data-easing="easeInOutExpo" data-speed="1250"><?php content('CTA'); ?> <i class="icon-caret-right m-0 ls0"></i></a>
+						<a href="<?php echo __link('CTA Link'); ?>" class="button button-circle button-xlarge font-weight-normal"><?php content('CTA'); ?> <i class="icon-caret-right m-0"></i></a>
 
 					</div>
 				</div>
@@ -112,6 +117,8 @@ function __link($content) {
 								</div>
 								<p><?php content('Services Para'); ?></p>
 								<a href="<?php echo __link('Services CTA Link'); ?>" data-scrollto="#price" class="button button-circle button-large bg-color2 font-weight-normal ml-0" data-offset="85" data-easing="easeInOutExpo" data-speed="1250"><?php content('Services CTA'); ?> <i class="icon-caret-right m-0"></i></a>
+								<a href="<?php echo __link('Services CTA2 Link'); ?>" class="bg-success button button-circle button-xlarge font-weight-normal"><?php content('Services CTA2'); ?></a>
+
 							</div>
 						</div>
 					</div>
