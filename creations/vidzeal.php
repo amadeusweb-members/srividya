@@ -47,7 +47,7 @@ $onlyCategory = !nodeIs('vidzeal') ? humanize(nodeValue()) : false;
 	<div class="portfolio row grid-container catalogue-container" data-aos="fade-up" data-aos-delay="300">
 <?php
 $lastCat = false;
-$base = replaceHtml('%url%%section%/assets/vidzeal-');
+$base = replaceHtml('%wildcard-safe-url%%section%/assets/vidzeal-');
 $showPrice = $canOrder = false && is_local();
 
 foreach ($catalogue->rows as $item) {
